@@ -1,0 +1,3 @@
+/workspaces/AdventCalendar-FinalProject/build/_deps/raylib-subbuild/CMakeFiles/raylib-populate.dir
+/workspaces/AdventCalendar-FinalProject/build/_deps/raylib-subbuild/CMakeFiles/edit_cache.dir
+/workspaces/AdventCalendar-FinalProject/build/_deps/raylib-subbuild/CMakeFiles/rebuild_cache.dir

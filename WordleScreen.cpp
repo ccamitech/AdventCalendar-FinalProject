@@ -18,9 +18,9 @@ namespace {
 
 
 const Color kBackground = {250, 246, 238, 255};
-const Color kGreen = {46, 125, 50, 255};        // backend "green": right letter, right spot
-const Color kRed = {178, 34, 34, 255};          // backend "red":   in the word, wrong spot
-const Color kGray = {120, 124, 126, 255};       // backend "gray":  not in the word
+const Color kGreen = {46, 125, 50, 255}; // backend "green": right letter, right spot
+const Color kRed = {178, 34, 34, 255}; // backend "red":   in the word, wrong spot
+const Color kGray = {120, 124, 126, 255}; // backend "gray":  not in the word
 const Color kEmptyEdge = {211, 214, 218, 255};
 const Color kTypedEdge = {135, 138, 140, 255};
 const Color kKeyIdle = {216, 219, 222, 255};
@@ -28,9 +28,9 @@ const Color kInk = {30, 30, 30, 255};
 const Color kWhite = {255, 255, 255, 255};
 
 
-const float kDesignHeight = 745.0f;     // HomeScreen window is 1440 x 745
-const float kFlipDelay = 0.28f;         // seconds between tiles flipping
-const float kFlipTime = 0.50f;          // seconds for one tile to flip
+const float kDesignHeight = 745.0f; // HomeScreen window is 1440 x 745
+const float kFlipDelay = 0.28f; // seconds between tiles flipping
+const float kFlipTime = 0.50f; // seconds for one tile to flip
 const float kShakeTime = 0.40f;
 
 
@@ -39,11 +39,11 @@ Color ColorFor(const string& name) {
     if (name == "green") return kGreen;
     if (name == "red")   return kRed;
     if (name == "gray")  return kGray;
-    return kKeyIdle;     // "white" / unknown
+    return kKeyIdle; // "white" / unknown
 }
 
 
-// Reads every whitespace-separated word of a text file (empty if it can't be opened).
+// this will read every whitespace-separated word of a text file (empty if it can't be opened).
 vector<string> ReadWordFile(const char* path) {
     vector<string> words;
     ifstream in(path);
@@ -68,8 +68,7 @@ string Upper(string s) {
 }
 
 
-// All sizes are computed from the window height so it still fits if the
-// window size changes.
+// all sizes are computed from the window height so it still fits if the window size changes
 struct Layout {
     float s, cx;
     float tile, gap, gridX, gridY, gridH;
@@ -113,7 +112,7 @@ void DrawCentered(const string& text, float cx, float y, int fontSize, Color c) 
 }
 
 
-// A tile whose height can be squashed (scaleY) for the flip animation.
+// this will draw a tile whose height can be squashed (scaleY) for the flip animation.
 void DrawTile(Rectangle r, float scaleY, Color edge, Color fill, Color ink,
               char letter, int fontSize, float edgeThickness) {
     float h = r.height * scaleY;
@@ -121,25 +120,21 @@ void DrawTile(Rectangle r, float scaleY, Color edge, Color fill, Color ink,
     r.height = h;
     DrawRectangleRec(r, edge);
     if (h > 2 * edgeThickness) {
-        DrawRectangleRec({r.x + edgeThickness, r.y + edgeThickness,
-                          r.width - 2 * edgeThickness, h - 2 * edgeThickness}, fill);
+        DrawRectangleRec({r.x + edgeThickness, r.y + edgeThickness, r.width - 2 * edgeThickness, h - 2 * edgeThickness}, fill);
     }
     if (letter != 0 && scaleY > 0.6f) {
         string t(1, letter);
         int w = MeasureText(t.c_str(), fontSize);
-        DrawText(t.c_str(), static_cast<int>(r.x + (r.width - w) / 2.0f),
-                 static_cast<int>(r.y + (h - fontSize) / 2.0f), fontSize, ink);
+        DrawText(t.c_str(), static_cast<int>(r.x + (r.width - w) / 2.0f), static_cast<int>(r.y + (h - fontSize) / 2.0f), fontSize, ink);
     }
 }
 
 
-// ENTER / BACKSPACE taps, read from raylib's key queue so that a quick tap is
-// never missed (IsKeyPressed() can miss a tap shorter than one frame).
+// ENTER / BACKSPACE taps, read from raylib's key queue so that a quick tap is never missed (IsKeyPressed() can miss a tap shorter than one frame).
 struct KeyTaps {
     bool enter = false;
     int  backspaces = 0;
 };
-
 
 KeyTaps PollKeyTaps() {
     KeyTaps t;
@@ -148,18 +143,18 @@ KeyTaps PollKeyTaps() {
         if (key == KEY_ENTER || key == KEY_KP_ENTER) t.enter = true;
         else if (key == KEY_BACKSPACE)               ++t.backspaces;
     }
-    // Holding BACKSPACE: raylib reports the auto-repeats separately.
+    // Holding backspace: raylib reports the auto-repeats separately.
     if (IsKeyPressedRepeat(KEY_BACKSPACE)) ++t.backspaces;
     return t;
 }
 
 
-}  // namespace
+} 
 
 
-// ==================================================================
+// ================================================================
 // Construction / game start
-// ==================================================================
+// =====================================================
 
 
 WordleScreen::WordleScreen()
@@ -168,7 +163,7 @@ WordleScreen::WordleScreen()
       revealStart_(-100), shakeStart_(-100), inputUnlockTime_(0), messageUntil_(0) {}
 
 
-WordleScreen::~WordleScreen() = default;    // here so Wordle is a complete type
+WordleScreen::~WordleScreen() = default; // here so Wordle is a complete type
 
 
 void WordleScreen::Start(int day) {
@@ -183,13 +178,13 @@ void WordleScreen::Start(int day) {
     message_.clear();
     messageUntil_ = 0;
     revealStart_ = shakeStart_ = -100;
-    inputUnlockTime_ = GetTime() + 0.2;   // ignore the click that opened this screen
+    inputUnlockTime_ = GetTime() + 0.2; // ignore the click that opened this screen
     game_.reset();
-    state_ = State::Error;                // stays Error unless everything below succeeds
+    state_ = State::Error; // stays Error unless everything below succeeds
 
 
     // 1) Make sure both word lists can be read from the folder we were run from.
-    //    (Checked here because Wordle::GetWord() would crash on an empty list.)
+    //    (Checked here because Wordle::GetWord() would and was crashing originally from my tests on an empty list.)
     vector<string> answers = ReadWordFile("words.txt");
     vector<string> allowedList = ReadWordFile("allowedwords.txt");
     if (answers.empty() || allowedList.empty()) return;
@@ -203,7 +198,9 @@ void WordleScreen::Start(int day) {
     //    must be an upper-case 5-letter word that is also in allowedwords.txt).
     bool anyUsable = false;
     for (const string& w : answers) {
-        if (IsUpperWord(w) && allowed.count(w)) { anyUsable = true; break; }
+        if (IsUpperWord(w) && allowed.count(w)) { 
+            anyUsable = true; break; 
+        }
     }
     if (!anyUsable) return;
 
@@ -212,9 +209,7 @@ void WordleScreen::Start(int day) {
     game_ = make_unique<Wordle>();
 
 
-    // 4) Let the backend pick the random answer. Skip any word that is not in
-    //    allowedwords.txt (e.g. CLAUS, SANTA) -- otherwise it could never be
-    //    guessed and the puzzle would be impossible to win.
+    // 4) Let the backend pick the random answer. Skip any word that is not in allowedwords.txt (e.g. CLAUS, SANTA), otherwise it could never be guessed and the puzzle would be impossible to win (which i think was part of the issue originally before)
     bool picked = false;
     for (size_t tries = 0; tries < answers.size(); ++tries) {
         string a = game_->GetWord();
@@ -235,9 +230,9 @@ string WordleScreen::Answer() const {
 }
 
 
-// ==================================================================
+// =============================================================
 // Update
-// ==================================================================
+// ===============================================================
 
 
 void WordleScreen::Update() {
@@ -245,13 +240,14 @@ void WordleScreen::Update() {
 
 
     if (GetTime() < inputUnlockTime_) {
-        while (GetCharPressed() > 0) {}   // drop anything typed during the lock
-        while (GetKeyPressed() > 0) {}    // ...including stale ENTER/BACKSPACE presses
+        while (GetCharPressed() > 0) {} // drop anything typed during the lock
+        while (GetKeyPressed() > 0) {} // including stale ENTER/BACKSPACE presses
         return;
     }
 
 
     switch (state_) {
+        // Code adapted and learned f
         case State::Error:
             while (GetCharPressed() > 0) {}
             if (PollKeyTaps().enter || IsMouseButtonPressed(MOUSE_BUTTON_LEFT)) finished_ = true;

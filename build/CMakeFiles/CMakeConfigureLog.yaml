@@ -61,8 +61,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-GrEdl4"
-      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-GrEdl4"
+      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-sK7YTm"
+      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-sK7YTm"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -71,13 +71,13 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-GrEdl4'
+        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-sK7YTm'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_81159/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_81159.dir/build.make CMakeFiles/cmTC_81159.dir/build
-        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-GrEdl4'
-        Building C object CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o
-        /usr/bin/cc   -v -o CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3dc0d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3dc0d.dir/build.make CMakeFiles/cmTC_3dc0d.dir/build
+        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-sK7YTm'
+        Building C object CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -87,8 +87,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_81159.dir/'
-         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_81159.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccUSBU1e.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3dc0d.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_3dc0d.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccZOrxVs.s
         GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -105,15 +105,15 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_81159.dir/'
-         as -v --64 -o CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o /tmp/ccUSBU1e.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3dc0d.dir/'
+         as -v --64 -o CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o /tmp/ccZOrxVs.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_81159
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_81159.dir/link.txt --verbose=1
-        /usr/bin/cc  -v CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o -o cmTC_81159 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_3dc0d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3dc0d.dir/link.txt --verbose=1
+        /usr/bin/cc  -v CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o -o cmTC_3dc0d 
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
@@ -126,10 +126,10 @@ events:
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_81159' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_81159.'
-         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccCnxj9N.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_81159 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_81159' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_81159.'
-        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-GrEdl4'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_3dc0d' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_3dc0d.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJnS1r5.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_3dc0d /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_3dc0d' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_3dc0d.'
+        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-sK7YTm'
         
       exitCode: 0
   -
@@ -163,13 +163,13 @@ events:
     message: |
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        ignore line: [Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-GrEdl4']
+        ignore line: [Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-sK7YTm']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_81159/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_81159.dir/build.make CMakeFiles/cmTC_81159.dir/build]
-        ignore line: [gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-GrEdl4']
-        ignore line: [Building C object CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3dc0d/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_3dc0d.dir/build.make CMakeFiles/cmTC_3dc0d.dir/build]
+        ignore line: [gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-sK7YTm']
+        ignore line: [Building C object CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -179,8 +179,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_81159.dir/']
-        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_81159.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccUSBU1e.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3dc0d.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_3dc0d.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccZOrxVs.s]
         ignore line: [GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
@@ -197,15 +197,15 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_81159.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o /tmp/ccUSBU1e.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3dc0d.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o /tmp/ccZOrxVs.s]
         ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_81159]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_81159.dir/link.txt --verbose=1]
-        ignore line: [/usr/bin/cc  -v CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o -o cmTC_81159 ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_3dc0d]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3dc0d.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/cc  -v CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o -o cmTC_3dc0d ]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
@@ -218,13 +218,13 @@ events:
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_81159' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_81159.']
-        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccCnxj9N.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_81159 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_3dc0d' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_3dc0d.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJnS1r5.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_3dc0d /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccCnxj9N.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccJnS1r5.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -242,7 +242,7 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_81159] ==> ignore
+          arg [cmTC_3dc0d] ==> ignore
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
@@ -254,7 +254,7 @@ events:
           arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
-          arg [CMakeFiles/cmTC_81159.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_3dc0d.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lgcc] ==> lib [gcc]
           arg [--push-state] ==> ignore
           arg [--as-needed] ==> ignore
@@ -294,8 +294,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-UOLHFl"
-      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-UOLHFl"
+      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-1uKEP9"
+      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-1uKEP9"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -304,13 +304,13 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-UOLHFl'
+        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-1uKEP9'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_97b9b/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_97b9b.dir/build.make CMakeFiles/cmTC_97b9b.dir/build
-        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-UOLHFl'
-        Building CXX object CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -v -o CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8ee63/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_8ee63.dir/build.make CMakeFiles/cmTC_8ee63.dir/build
+        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-1uKEP9'
+        Building CXX object CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -320,8 +320,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_97b9b.dir/'
-         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_97b9b.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccbEIo3Z.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8ee63.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_8ee63.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccjgYan2.s
         GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -342,15 +342,15 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: 7896445e4990772fdae9dc0659a99266
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_97b9b.dir/'
-         as -v --64 -o CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccbEIo3Z.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8ee63.dir/'
+         as -v --64 -o CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccjgYan2.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_97b9b
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_97b9b.dir/link.txt --verbose=1
-        /usr/bin/c++  -v CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_97b9b 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_8ee63
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8ee63.dir/link.txt --verbose=1
+        /usr/bin/c++  -v CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_8ee63 
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
@@ -363,10 +363,10 @@ events:
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_97b9b' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_97b9b.'
-         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccL8SmTf.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_97b9b /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_97b9b' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_97b9b.'
-        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-UOLHFl'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_8ee63' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_8ee63.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cchCR7QX.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_8ee63 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_8ee63' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_8ee63.'
+        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-1uKEP9'
         
       exitCode: 0
   -
@@ -406,13 +406,13 @@ events:
     message: |
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        ignore line: [Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-UOLHFl']
+        ignore line: [Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-1uKEP9']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_97b9b/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_97b9b.dir/build.make CMakeFiles/cmTC_97b9b.dir/build]
-        ignore line: [gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-UOLHFl']
-        ignore line: [Building CXX object CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8ee63/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_8ee63.dir/build.make CMakeFiles/cmTC_8ee63.dir/build]
+        ignore line: [gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-1uKEP9']
+        ignore line: [Building CXX object CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -422,8 +422,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_97b9b.dir/']
-        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_97b9b.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccbEIo3Z.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8ee63.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_8ee63.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccjgYan2.s]
         ignore line: [GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
@@ -444,15 +444,15 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 7896445e4990772fdae9dc0659a99266]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_97b9b.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccbEIo3Z.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8ee63.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccjgYan2.s]
         ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_97b9b]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_97b9b.dir/link.txt --verbose=1]
-        ignore line: [/usr/bin/c++  -v CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_97b9b ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_8ee63]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8ee63.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/c++  -v CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_8ee63 ]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
@@ -465,13 +465,13 @@ events:
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_97b9b' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_97b9b.']
-        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccL8SmTf.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_97b9b /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_8ee63' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_8ee63.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cchCR7QX.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_8ee63 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccL8SmTf.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cchCR7QX.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -489,7 +489,7 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_97b9b] ==> ignore
+          arg [cmTC_8ee63] ==> ignore
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
@@ -501,7 +501,7 @@ events:
           arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
-          arg [CMakeFiles/cmTC_97b9b.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_8ee63.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -540,8 +540,8 @@ events:
     checks:
       - "Performing Test COMPILER_HAS_THOSE_TOGGLES"
     directories:
-      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-rq3Dzt"
-      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-rq3Dzt"
+      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-fl9YZq"
+      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-fl9YZq"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_EXE_LINKER_FLAGS: ""
@@ -550,17 +550,17 @@ events:
       variable: "COMPILER_HAS_THOSE_TOGGLES"
       cached: true
       stdout: |
-        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-rq3Dzt'
+        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-fl9YZq'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_83cc3/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_83cc3.dir/build.make CMakeFiles/cmTC_83cc3.dir/build
-        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-rq3Dzt'
-        Building C object CMakeFiles/cmTC_83cc3.dir/src.c.o
-        /usr/bin/cc -DCOMPILER_HAS_THOSE_TOGGLES  -Werror=pointer-arith -o CMakeFiles/cmTC_83cc3.dir/src.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-rq3Dzt/src.c
-        Linking C executable cmTC_83cc3
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_83cc3.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_83cc3.dir/src.c.o -o cmTC_83cc3 
-        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-rq3Dzt'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2222b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2222b.dir/build.make CMakeFiles/cmTC_2222b.dir/build
+        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-fl9YZq'
+        Building C object CMakeFiles/cmTC_2222b.dir/src.c.o
+        /usr/bin/cc -DCOMPILER_HAS_THOSE_TOGGLES  -Werror=pointer-arith -o CMakeFiles/cmTC_2222b.dir/src.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-fl9YZq/src.c
+        Linking C executable cmTC_2222b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2222b.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_2222b.dir/src.c.o -o cmTC_2222b 
+        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-fl9YZq'
         
       exitCode: 0
   -
@@ -574,8 +574,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-45CMOv"
-      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-45CMOv"
+      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-wLbsXm"
+      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-wLbsXm"
     cmakeVariables:
       CMAKE_C_FLAGS: "-fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith "
       CMAKE_EXE_LINKER_FLAGS: ""
@@ -584,17 +584,17 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-45CMOv'
+        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-wLbsXm'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1d19c/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_1d19c.dir/build.make CMakeFiles/cmTC_1d19c.dir/build
-        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-45CMOv'
-        Building C object CMakeFiles/cmTC_1d19c.dir/src.c.o
-        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -o CMakeFiles/cmTC_1d19c.dir/src.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-45CMOv/src.c
-        Linking C executable cmTC_1d19c
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1d19c.dir/link.txt --verbose=1
-        /usr/bin/cc -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   CMakeFiles/cmTC_1d19c.dir/src.c.o -o cmTC_1d19c 
-        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-45CMOv'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_dc977/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_dc977.dir/build.make CMakeFiles/cmTC_dc977.dir/build
+        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-wLbsXm'
+        Building C object CMakeFiles/cmTC_dc977.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -o CMakeFiles/cmTC_dc977.dir/src.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-wLbsXm/src.c
+        Linking C executable cmTC_dc977
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dc977.dir/link.txt --verbose=1
+        /usr/bin/cc -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   CMakeFiles/cmTC_dc977.dir/src.c.o -o cmTC_dc977 
+        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-wLbsXm'
         
       exitCode: 0
   -
@@ -606,8 +606,8 @@ events:
     checks:
       - "Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so"
     directories:
-      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-0dAs8H"
-      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-0dAs8H"
+      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-QjPpTM"
+      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-QjPpTM"
     cmakeVariables:
       CMAKE_C_FLAGS: "-fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith "
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -617,17 +617,17 @@ events:
       variable: "X11_LIB_X11_SOLO"
       cached: true
       stdout: |
-        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-0dAs8H'
+        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-QjPpTM'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d1fd9/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_d1fd9.dir/build.make CMakeFiles/cmTC_d1fd9.dir/build
-        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-0dAs8H'
-        Building C object CMakeFiles/cmTC_d1fd9.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=XOpenDisplay -std=gnu99 -o CMakeFiles/cmTC_d1fd9.dir/CheckFunctionExists.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-0dAs8H/CheckFunctionExists.c
-        Linking C executable cmTC_d1fd9
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d1fd9.dir/link.txt --verbose=1
-        /usr/bin/cc -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_d1fd9.dir/CheckFunctionExists.c.o -o cmTC_d1fd9  /usr/lib/x86_64-linux-gnu/libX11.so /usr/lib/x86_64-linux-gnu/libXext.so 
-        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-0dAs8H'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7ca89/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7ca89.dir/build.make CMakeFiles/cmTC_7ca89.dir/build
+        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-QjPpTM'
+        Building C object CMakeFiles/cmTC_7ca89.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=XOpenDisplay -std=gnu99 -o CMakeFiles/cmTC_7ca89.dir/CheckFunctionExists.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-QjPpTM/CheckFunctionExists.c
+        Linking C executable cmTC_7ca89
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7ca89.dir/link.txt --verbose=1
+        /usr/bin/cc -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_7ca89.dir/CheckFunctionExists.c.o -o cmTC_7ca89  /usr/lib/x86_64-linux-gnu/libX11.so /usr/lib/x86_64-linux-gnu/libXext.so 
+        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-QjPpTM'
         
       exitCode: 0
   -
@@ -639,8 +639,8 @@ events:
     checks:
       - "Looking for gethostbyname"
     directories:
-      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-X2C1ZX"
-      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-X2C1ZX"
+      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-ajY6E1"
+      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-ajY6E1"
     cmakeVariables:
       CMAKE_C_FLAGS: "-fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith "
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -650,17 +650,17 @@ events:
       variable: "CMAKE_HAVE_GETHOSTBYNAME"
       cached: true
       stdout: |
-        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-X2C1ZX'
+        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-ajY6E1'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8f64c/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_8f64c.dir/build.make CMakeFiles/cmTC_8f64c.dir/build
-        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-X2C1ZX'
-        Building C object CMakeFiles/cmTC_8f64c.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=gethostbyname -std=gnu99 -o CMakeFiles/cmTC_8f64c.dir/CheckFunctionExists.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-X2C1ZX/CheckFunctionExists.c
-        Linking C executable cmTC_8f64c
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8f64c.dir/link.txt --verbose=1
-        /usr/bin/cc -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_8f64c.dir/CheckFunctionExists.c.o -o cmTC_8f64c 
-        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-X2C1ZX'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2c50f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2c50f.dir/build.make CMakeFiles/cmTC_2c50f.dir/build
+        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-ajY6E1'
+        Building C object CMakeFiles/cmTC_2c50f.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=gethostbyname -std=gnu99 -o CMakeFiles/cmTC_2c50f.dir/CheckFunctionExists.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-ajY6E1/CheckFunctionExists.c
+        Linking C executable cmTC_2c50f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2c50f.dir/link.txt --verbose=1
+        /usr/bin/cc -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_2c50f.dir/CheckFunctionExists.c.o -o cmTC_2c50f 
+        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-ajY6E1'
         
       exitCode: 0
   -
@@ -672,8 +672,8 @@ events:
     checks:
       - "Looking for connect"
     directories:
-      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-42Lsbj"
-      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-42Lsbj"
+      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-M4g462"
+      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-M4g462"
     cmakeVariables:
       CMAKE_C_FLAGS: "-fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith "
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -683,17 +683,17 @@ events:
       variable: "CMAKE_HAVE_CONNECT"
       cached: true
       stdout: |
-        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-42Lsbj'
+        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-M4g462'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_482e1/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_482e1.dir/build.make CMakeFiles/cmTC_482e1.dir/build
-        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-42Lsbj'
-        Building C object CMakeFiles/cmTC_482e1.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=connect -std=gnu99 -o CMakeFiles/cmTC_482e1.dir/CheckFunctionExists.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-42Lsbj/CheckFunctionExists.c
-        Linking C executable cmTC_482e1
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_482e1.dir/link.txt --verbose=1
-        /usr/bin/cc -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_482e1.dir/CheckFunctionExists.c.o -o cmTC_482e1 
-        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-42Lsbj'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9c29e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_9c29e.dir/build.make CMakeFiles/cmTC_9c29e.dir/build
+        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-M4g462'
+        Building C object CMakeFiles/cmTC_9c29e.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=connect -std=gnu99 -o CMakeFiles/cmTC_9c29e.dir/CheckFunctionExists.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-M4g462/CheckFunctionExists.c
+        Linking C executable cmTC_9c29e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9c29e.dir/link.txt --verbose=1
+        /usr/bin/cc -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_9c29e.dir/CheckFunctionExists.c.o -o cmTC_9c29e 
+        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-M4g462'
         
       exitCode: 0
   -
@@ -705,8 +705,8 @@ events:
     checks:
       - "Looking for remove"
     directories:
-      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-8e13x8"
-      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-8e13x8"
+      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-MX6WRB"
+      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-MX6WRB"
     cmakeVariables:
       CMAKE_C_FLAGS: "-fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith "
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -716,17 +716,17 @@ events:
       variable: "CMAKE_HAVE_REMOVE"
       cached: true
       stdout: |
-        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-8e13x8'
+        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-MX6WRB'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4636a/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_4636a.dir/build.make CMakeFiles/cmTC_4636a.dir/build
-        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-8e13x8'
-        Building C object CMakeFiles/cmTC_4636a.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=remove -std=gnu99 -o CMakeFiles/cmTC_4636a.dir/CheckFunctionExists.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-8e13x8/CheckFunctionExists.c
-        Linking C executable cmTC_4636a
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4636a.dir/link.txt --verbose=1
-        /usr/bin/cc -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_4636a.dir/CheckFunctionExists.c.o -o cmTC_4636a 
-        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-8e13x8'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0bfb6/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0bfb6.dir/build.make CMakeFiles/cmTC_0bfb6.dir/build
+        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-MX6WRB'
+        Building C object CMakeFiles/cmTC_0bfb6.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=remove -std=gnu99 -o CMakeFiles/cmTC_0bfb6.dir/CheckFunctionExists.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-MX6WRB/CheckFunctionExists.c
+        Linking C executable cmTC_0bfb6
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0bfb6.dir/link.txt --verbose=1
+        /usr/bin/cc -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_0bfb6.dir/CheckFunctionExists.c.o -o cmTC_0bfb6 
+        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-MX6WRB'
         
       exitCode: 0
   -
@@ -738,8 +738,8 @@ events:
     checks:
       - "Looking for shmat"
     directories:
-      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-qWRoXg"
-      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-qWRoXg"
+      source: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-00bhNw"
+      binary: "/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-00bhNw"
     cmakeVariables:
       CMAKE_C_FLAGS: "-fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith "
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -749,17 +749,17 @@ events:
       variable: "CMAKE_HAVE_SHMAT"
       cached: true
       stdout: |
-        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-qWRoXg'
+        Change Dir: '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-00bhNw'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_54ef4/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_54ef4.dir/build.make CMakeFiles/cmTC_54ef4.dir/build
-        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-qWRoXg'
-        Building C object CMakeFiles/cmTC_54ef4.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=shmat -std=gnu99 -o CMakeFiles/cmTC_54ef4.dir/CheckFunctionExists.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-qWRoXg/CheckFunctionExists.c
-        Linking C executable cmTC_54ef4
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_54ef4.dir/link.txt --verbose=1
-        /usr/bin/cc -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_54ef4.dir/CheckFunctionExists.c.o -o cmTC_54ef4 
-        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-qWRoXg'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e3e4b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e3e4b.dir/build.make CMakeFiles/cmTC_e3e4b.dir/build
+        gmake[1]: Entering directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-00bhNw'
+        Building C object CMakeFiles/cmTC_e3e4b.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=shmat -std=gnu99 -o CMakeFiles/cmTC_e3e4b.dir/CheckFunctionExists.c.o -c /workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-00bhNw/CheckFunctionExists.c
+        Linking C executable cmTC_e3e4b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e3e4b.dir/link.txt --verbose=1
+        /usr/bin/cc -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_e3e4b.dir/CheckFunctionExists.c.o -o cmTC_e3e4b 
+        gmake[1]: Leaving directory '/workspaces/AdventCalendar-FinalProject/build/CMakeFiles/CMakeScratch/TryCompile-00bhNw'
         
       exitCode: 0
 ...

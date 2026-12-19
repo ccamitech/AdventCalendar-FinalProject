@@ -24,12 +24,11 @@ const Color kKeyIdle = {216, 219, 222, 255};
 const Color kInk = {30, 30, 30, 255};
 const Color kWhite = {255, 255, 255, 255};
 
-
+// reminder remidner we need to have this in order for it to look correctly, especially the tile flips which will be an issue later on
 const float kDesignHeight = 745.0f; // HomeScreen window is 1440 x 745
 const float kFlipDelay = 0.28f; // seconds between tiles flipping
 const float kFlipTime = 0.50f; // seconds for one tile to flip
 const float kShakeTime = 0.40f;
-
 
 // Map a backend colour word to a raylib colour.
 Color ColorFor(const string& name) {
@@ -38,7 +37,6 @@ Color ColorFor(const string& name) {
     if (name == "gray")  return kGray;
     return kKeyIdle; // "white" / unknown
 }
-
 
 // this will read every whitespace-separated word of a text file (empty if it can't be opened).
 vector<string> ReadWordFile(const char* path) {
@@ -49,7 +47,6 @@ vector<string> ReadWordFile(const char* path) {
     return words;
 }
 
-
 bool IsUpperWord(const string& w) {
     if (w.size() != static_cast<size_t>(WordleScreen::WORD_LENGTH)) return false;
     for (char c : w) {
@@ -58,12 +55,10 @@ bool IsUpperWord(const string& w) {
     return true;
 }
 
-
 string Upper(string s) {
     for (char& c : s) c = static_cast<char>(toupper(static_cast<unsigned char>(c)));
     return s;
 }
-
 
 // all sizes are computed from the window height so it still fits if the window size changes
 struct Layout {
@@ -71,7 +66,6 @@ struct Layout {
     float tile, gap, gridX, gridY, gridH;
     float kbTop, keyH, keyW, wideW, keyGap;
 };
-
 
 Layout MakeLayout() {
     Layout L;
@@ -91,23 +85,19 @@ Layout MakeLayout() {
     return L;
 }
 
-
 Rectangle ResultPanelRect(const Layout& L) {
     return {L.cx - 280 * L.s, L.kbTop, 560 * L.s, 170 * L.s};
 }
-
 
 Rectangle ContinueRect(const Layout& L) {
     Rectangle p = ResultPanelRect(L);
     return {p.x + p.width / 2 - 130 * L.s, p.y + p.height - 56 * L.s, 260 * L.s, 40 * L.s};
 }
 
-
 void DrawCentered(const string& text, float cx, float y, int fontSize, Color c) {
     int w = MeasureText(text.c_str(), fontSize);
     DrawText(text.c_str(), static_cast<int>(cx - w / 2.0f), static_cast<int>(y), fontSize, c);
 }
-
 
 // this will draw a tile whose height can be squashed (scaleY) for the flip animation.
 void DrawTile(Rectangle r, float scaleY, Color edge, Color fill, Color ink,
@@ -126,7 +116,6 @@ void DrawTile(Rectangle r, float scaleY, Color edge, Color fill, Color ink,
     }
 }
 
-
 // ENTER / BACKSPACE taps, read from raylib's key queue so that a quick tap is never missed (IsKeyPressed() can miss a tap shorter than one frame).
 struct KeyTaps {
     bool enter = false;
@@ -144,13 +133,11 @@ KeyTaps PollKeyTaps() {
     if (IsKeyPressedRepeat(KEY_BACKSPACE)) ++t.backspaces;
     return t;
 }
-
-
 } 
 
 
 // ================================================================
-// Construction / game start
+// construction / game start
 // =====================================================
 
 
@@ -159,9 +146,7 @@ WordleScreen::WordleScreen()
       keyStatus_(26, "white"), pendingKeyStatus_(26, "white"),
       revealStart_(-100), shakeStart_(-100), inputUnlockTime_(0), messageUntil_(0) {}
 
-
 WordleScreen::~WordleScreen() = default; // here so Wordle is a complete type
-
 
 void WordleScreen::Start(int day) {
     day_ = day;
@@ -179,9 +164,7 @@ void WordleScreen::Start(int day) {
     game_.reset();
     state_ = State::Error; // stays Error unless everything below succeeds
 
-
-    // 1) Make sure both word lists can be read from the folder we were run from.
-    //    (Checked here because Wordle::GetWord() would and was crashing originally from my tests on an empty list.)
+    // 1) Make sure both word lists can be read from the folder we were run from (Checked here because Wordle::GetWord() would and was crashing originally from my tests on an empty list.)
     vector<string> answers = ReadWordFile("words.txt");
     vector<string> allowedList = ReadWordFile("allowedwords.txt");
     if (answers.empty() || allowedList.empty()) return;
@@ -191,8 +174,7 @@ void WordleScreen::Start(int day) {
     for (const string& w : allowedList) allowed.insert(Upper(w));
 
 
-    // 2) Need at least one answer the player will be able to type in (the answer
-    //    must be an upper-case 5-letter word that is also in allowedwords.txt).
+    // 2) need at least one answer the player will be able to type in (the answer must be an upper-case 5-letter word that is also in allowedwords.txt).
     bool anyUsable = false;
     for (const string& w : answers) {
         if (IsUpperWord(w) && allowed.count(w)) { 
@@ -201,10 +183,8 @@ void WordleScreen::Start(int day) {
     }
     if (!anyUsable) return;
 
-
     // 3) Fresh backend: new alphabet / guesses / answer.
     game_ = make_unique<Wordle>();
-
 
     // 4) Let the backend pick the random answer. Skip any word that is not in allowedwords.txt (e.g. CLAUS, SANTA), otherwise it could never be guessed and the puzzle would be impossible to win (which i think was part of the issue originally before)
     bool picked = false;
@@ -223,16 +203,13 @@ void WordleScreen::Start(int day) {
     state_ = State::Playing;
 }
 
-
 string WordleScreen::Answer() const {
     return game_ ? game_->GetAnswer() : string();
 }
 
-
 // =============================================================
 // Update
 // ===============================================================
-
 
 void WordleScreen::Update() {
     if (state_ == State::Idle) return;
@@ -483,7 +460,6 @@ void WordleScreen::DrawGrid() const {
         }
     }
 }
-
 
 void WordleScreen::DrawToast() const {
     if (GetTime() >= messageUntil_ || message_.empty()) {

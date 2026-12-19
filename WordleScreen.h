@@ -1,51 +1,111 @@
+#ifndef WORDLE_SCREEN_H
+#define WORDLE_SCREEN_H
 
-#ifndef WORDLESCREEN_H
-#define WORDLESCREEN_H
 
-#include "raylib.h"
-#include "Wordle.h"
-
+#include <memory>
 #include <string>
 #include <vector>
 
+
+#include "raylib.h"
+
+
 using namespace std;
 
-const int WORD_LENGTH = 5;
-const int MAX_ATTEMPTS = 6;
+
+class Wordle;
+
 
 class WordleScreen {
 public:
-    WordleScreen();
+    static constexpr int WORD_LENGTH  = 5;
+    static constexpr int MAX_ATTEMPTS = 6;
 
-    void Reset();
-    bool UpdateAndDraw(Wordle& game);
+
+    WordleScreen();
+    ~WordleScreen();
+    WordleScreen(const WordleScreen&) = delete;
+    WordleScreen& operator=(const WordleScreen&) = delete;
+
+
+    // Begin a fresh puzzle for calendar day 1-25 (picks a random answer).
+    void Start(int day);
+
+
+    // Call once per frame: handles typing, clicks and animation timers.
+    void Update();
+
+
+    // Call once per frame between BeginDrawing()/EndDrawing().
+    void Draw() const;
+
+
+    // True once the player has finished (won or lost) AND pressed ENTER/Continue.
+    // Also true if the word files could not be loaded and the player pressed ENTER.
+    bool IsFinished() const { return finished_; }
+
+
+    bool Won() const { return won_; }
+
+
+    int GuessesUsed() const { return static_cast<int>(submitted_.size()); }
+    int Day() const { return day_; }
+    string Answer() const;
+
 
 private:
-    string currentInput;
-    string message;
+    enum class State { Idle, Playing, Revealing, Won, Lost, Error };
+    enum class KeyAction { Letter, Enter, Delete };
 
-    vector<string> displayedGuesses;
-    vector<vector<string>> displayedResults;
-    vector<string> keyboardStatus;
 
-    bool finished;
-    bool won;
+    struct Key {
+        Rectangle rect;
+        string label;
+        KeyAction action;
+        char letter;    // only meaningful for KeyAction::Letter
+    };
 
-    void ReadKeyboard(Wordle& game);
-    void SubmitCurrentGuess(Wordle& game);
 
+    void HandleKeyboardInput();
+    void HandleMouseInput();
+    void TypeLetter(char letter);
+    void Backspace();
+    void SubmitCurrentGuess();
+    void FinishReveal();
+    void ShowMessage(const string& text, double seconds);
+
+
+    vector<Key> BuildKeyboard() const;
+    void DrawBorder() const;
     void DrawHeader() const;
-    void DrawBoard() const;
+    void DrawGrid() const;
+    void DrawToast() const;
     void DrawKeyboard() const;
-    void DrawMessage() const;
+    void DrawResultPanel() const;
+    void DrawErrorScreen() const;
 
-    Color GetTileColor(const string& status) const;
-    Color GetKeyColor(const string& status) const;
 
-    void UpdateKeyboard(
-        const string& guess,
-        const vector<string>& result
-    );
+    // --- state ---
+    unique_ptr<Wordle> game_;    // backend (unique_ptr: Wordle isn't assignable)
+    State state_;
+    int day_;
+    bool won_;
+    bool finished_;
+
+
+    string current_;                     // letters typed so far
+    vector<string> submitted_;           // accepted guesses
+    vector<vector<string>> scores_;      // "green"/"red"/"gray" per tile
+    vector<string> keyStatus_;           // 26 entries shown on the keyboard
+    vector<string> pendingKeyStatus_;    // applied after the flip
+
+
+    double revealStart_;
+    double shakeStart_;
+    double inputUnlockTime_;    // ignores the click that opened this screen
+    string message_;
+    double messageUntil_;
 };
+
 
 #endif

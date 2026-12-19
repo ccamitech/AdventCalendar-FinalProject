@@ -8,8 +8,6 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/workspaces/AdventCalendar-FinalProject/Wordle.cpp" "CMakeFiles/main.dir/Wordle.cpp.o" "gcc" "CMakeFiles/main.dir/Wordle.cpp.o.d"
-  "/workspaces/AdventCalendar-FinalProject/WordleScreen.cpp" "CMakeFiles/main.dir/WordleScreen.cpp.o" "gcc" "CMakeFiles/main.dir/WordleScreen.cpp.o.d"
   "/workspaces/AdventCalendar-FinalProject/main.cpp" "CMakeFiles/main.dir/main.cpp.o" "gcc" "CMakeFiles/main.dir/main.cpp.o.d"
   )
 

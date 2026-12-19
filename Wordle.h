@@ -61,6 +61,11 @@ class Wordle {
         bool WonGame();
         bool GameEnded();
         vector<string> AlphabetsAccessed();
+
+        // Cami added 
+        //bool HasWords() const;
+        //void SetGuess(const string& w);
+
 };
 
 

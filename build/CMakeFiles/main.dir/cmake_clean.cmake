@@ -1,8 +1,4 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/main.dir/Wordle.cpp.o"
-  "CMakeFiles/main.dir/Wordle.cpp.o.d"
-  "CMakeFiles/main.dir/WordleScreen.cpp.o"
-  "CMakeFiles/main.dir/WordleScreen.cpp.o.d"
   "CMakeFiles/main.dir/main.cpp.o"
   "CMakeFiles/main.dir/main.cpp.o.d"
   "main"

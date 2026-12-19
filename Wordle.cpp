@@ -257,4 +257,3 @@ vector<string> Wordle::PlayGuess(const string& input) {
 
     return result;
 }
-

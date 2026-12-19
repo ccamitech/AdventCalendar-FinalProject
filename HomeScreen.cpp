@@ -1,14 +1,12 @@
 #include <iostream>
 #include <string>
 #include <vector>
-
+#include "WordleScreen.h"
 
 #include "raylib.h"
 
 
 using namespace std;
-
-
 
 
 class HomeScreen {
@@ -149,37 +147,56 @@ void HomeScreen::CreateHomeScreen() {
 void HomeScreen::GoToWordle() {
 
 
-   for (int i = 0; i < 25; ++i) {
-      
-       // draws associated rectangle if mouse is over that rectangle
+
+    for (int i = 0; i < 25; ++i) {
+
+
+        // draws associated rectangle if mouse is over that rectangle
        if (CheckCollisionPointRec(GetMousePosition(), giftArea.at(i))) {
            HighlightBox(i);
 
 
            // once box clicked, sends to wordle screen
            if (IsMouseButtonPressed(MOUSE_BUTTON_LEFT) && !giftClicked.at(i)) {
-          
-               // TODO: WordleFunction at the i position
-               cout << "Gift " << i + 1 << endl;
 
 
-               // TODO: if they win the wordle function then the bool is true
-               bool winGamePlaceholder = true;
-               UpdateStats(winGamePlaceholder);
-              
-               CheckOffBox(i);
+               //TODO: WordleFunction at the i position
+               //cout << "Gift " << i + 1 << endl;
+               // Opens the Wordle game for the selected calendar day
+                WordleScreen wordle;
 
 
-               enterPressed = false;
-              
-               break;
-           }
-       }
-  
-   }
+                wordle.Start(i + 1);
+
+
+                while (!WindowShouldClose() && !wordle.IsFinished()) {
+                    wordle.Update();
+
+
+                    BeginDrawing();
+                    wordle.Draw();
+                    EndDrawing();
+                }
+
+
+               // Only count the game if the player actually played it
+               // (not if the word files failed to load or the window was closed).
+               if (wordle.IsFinished() && wordle.GuessesUsed() > 0) {
+                   UpdateStats(wordle.Won());   // games played + wins
+                   CheckOffBox(i);              // lock this day so it can't be replayed
+                   enterPressed = false;        // show the statistics screen
+               }
+
+
+                 break;
+             }
+         }
+     }
+
 
 
 }
+
 
 
 void HomeScreen::CheckOffBox(int i) {

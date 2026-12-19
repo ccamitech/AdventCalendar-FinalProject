@@ -246,54 +246,6 @@ update_mappings/fast:
 	$(MAKE) $(MAKESILENT) -f _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/build.make _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/build
 .PHONY : update_mappings/fast
 
-Wordle.o: Wordle.cpp.o
-.PHONY : Wordle.o
-
-# target to build an object file
-Wordle.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Wordle.cpp.o
-.PHONY : Wordle.cpp.o
-
-Wordle.i: Wordle.cpp.i
-.PHONY : Wordle.i
-
-# target to preprocess a source file
-Wordle.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Wordle.cpp.i
-.PHONY : Wordle.cpp.i
-
-Wordle.s: Wordle.cpp.s
-.PHONY : Wordle.s
-
-# target to generate assembly for a file
-Wordle.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Wordle.cpp.s
-.PHONY : Wordle.cpp.s
-
-WordleScreen.o: WordleScreen.cpp.o
-.PHONY : WordleScreen.o
-
-# target to build an object file
-WordleScreen.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/WordleScreen.cpp.o
-.PHONY : WordleScreen.cpp.o
-
-WordleScreen.i: WordleScreen.cpp.i
-.PHONY : WordleScreen.i
-
-# target to preprocess a source file
-WordleScreen.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/WordleScreen.cpp.i
-.PHONY : WordleScreen.cpp.i
-
-WordleScreen.s: WordleScreen.cpp.s
-.PHONY : WordleScreen.s
-
-# target to generate assembly for a file
-WordleScreen.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/WordleScreen.cpp.s
-.PHONY : WordleScreen.cpp.s
-
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -337,12 +289,6 @@ help:
 	@echo "... glfw"
 	@echo "... main"
 	@echo "... raylib"
-	@echo "... Wordle.o"
-	@echo "... Wordle.i"
-	@echo "... Wordle.s"
-	@echo "... WordleScreen.o"
-	@echo "... WordleScreen.i"
-	@echo "... WordleScreen.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

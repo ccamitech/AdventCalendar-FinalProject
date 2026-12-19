@@ -143,7 +143,9 @@ void HomeScreen::CreateHomeScreen() {
    CloseWindow();
 }
 
-
+// =================================================
+// Cami changed this
+// ==============================================================
 void HomeScreen::GoToWordle() {
 
 
@@ -151,44 +153,35 @@ void HomeScreen::GoToWordle() {
     for (int i = 0; i < 25; ++i) {
 
 
-        // draws associated rectangle if mouse is over that rectangle
+    // draws associated rectangle if mouse is over that rectangle
        if (CheckCollisionPointRec(GetMousePosition(), giftArea.at(i))) {
            HighlightBox(i);
 
-
            // once box clicked, sends to wordle screen
            if (IsMouseButtonPressed(MOUSE_BUTTON_LEFT) && !giftClicked.at(i)) {
-
 
                //TODO: WordleFunction at the i position
                //cout << "Gift " << i + 1 << endl;
                // Opens the Wordle game for the selected calendar day
                 WordleScreen wordle;
 
-
                 wordle.Start(i + 1);
-
 
                 while (!WindowShouldClose() && !wordle.IsFinished()) {
                     wordle.Update();
-
-
                     BeginDrawing();
                     wordle.Draw();
                     EndDrawing();
                 }
 
-
-               // Only count the game if the player actually played it
-               // (not if the word files failed to load or the window was closed).
+               // should only count the game if the player actually played it (not if the word files failed to load or the window was closed).
                if (wordle.IsFinished() && wordle.GuessesUsed() > 0) {
-                   UpdateStats(wordle.Won());   // games played + wins
-                   CheckOffBox(i);              // lock this day so it can't be replayed
-                   enterPressed = false;        // show the statistics screen
+                   UpdateStats(wordle.Won()); // games played + wins
+                   CheckOffBox(i); // lock this day so it can't be replayed
+                   enterPressed = false; // show the statistics screen
                }
 
-
-                 break;
+                break;
              }
          }
      }
@@ -197,19 +190,15 @@ void HomeScreen::GoToWordle() {
 
 }
 
-
-
 void HomeScreen::CheckOffBox(int i) {
    giftClicked.at(i) = true;
 
 
 }
 
-
 void HomeScreen::HighlightBox(int i) {
    DrawRectangleLinesEx(giftArea.at(i), 3, MAROON);
 }
-
 
 void HomeScreen::ResultScreen() {
    ClearBackground(WHITE);

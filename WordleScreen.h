@@ -1,20 +1,14 @@
 #ifndef WORDLE_SCREEN_H
 #define WORDLE_SCREEN_H
 
-
 #include <memory>
 #include <string>
 #include <vector>
-
-
 #include "raylib.h"
-
 
 using namespace std;
 
-
 class Wordle;
-
 
 class WordleScreen {
 public:
@@ -28,20 +22,19 @@ public:
     WordleScreen& operator=(const WordleScreen&) = delete;
 
 
-    // Begin a fresh puzzle for calendar day 1-25 (picks a random answer).
+    // should a fresh puzzle for calendar day 1-25 (picks a random answer).
     void Start(int day);
 
 
-    // Call once per frame: handles typing, clicks and animation timers.
+    // should handles typing, clicks and animation timers.
     void Update();
 
 
-    // Call once per frame between BeginDrawing()/EndDrawing().
+    // calls once per frame between BeginDrawing()/EndDrawing().
     void Draw() const;
 
 
-    // True once the player has finished (won or lost) AND pressed ENTER/Continue.
-    // Also true if the word files could not be loaded and the player pressed ENTER.
+    // True once the player has finished (won or lost) AND pressed ENTER/Continue. Also true if the word files could not be loaded and the player pressed ENTER.
     bool IsFinished() const { return finished_; }
 
 
@@ -53,6 +46,10 @@ public:
     string Answer() const;
 
 
+// ===========================================================================
+//===========================================================================
+
+
 private:
     enum class State { Idle, Playing, Revealing, Won, Lost, Error };
     enum class KeyAction { Letter, Enter, Delete };
@@ -62,9 +59,8 @@ private:
         Rectangle rect;
         string label;
         KeyAction action;
-        char letter;    // only meaningful for KeyAction::Letter
+        char letter; 
     };
-
 
     void HandleKeyboardInput();
     void HandleMouseInput();
@@ -74,7 +70,6 @@ private:
     void FinishReveal();
     void ShowMessage(const string& text, double seconds);
 
-
     vector<Key> BuildKeyboard() const;
     void DrawBorder() const;
     void DrawHeader() const;
@@ -83,26 +78,26 @@ private:
     void DrawKeyboard() const;
     void DrawResultPanel() const;
     void DrawErrorScreen() const;
-
-
-    // --- state ---
-    unique_ptr<Wordle> game_;    // backend (unique_ptr: Wordle isn't assignable)
+    
+    unique_ptr<Wordle> game_; // Learned from:
+    // https://www.geeksforgeeks.org/cpp/unique_ptr-in-cpp/
+    // and
+    // https://stackoverflow.com/questions/16894400/how-to-declare-stdunique-ptr-and-what-is-the-use-of-it
+    // Accessed 12/18/2026
     State state_;
     int day_;
     bool won_;
     bool finished_;
 
-
-    string current_;                     // letters typed so far
-    vector<string> submitted_;           // accepted guesses
-    vector<vector<string>> scores_;      // "green"/"red"/"gray" per tile
-    vector<string> keyStatus_;           // 26 entries shown on the keyboard
-    vector<string> pendingKeyStatus_;    // applied after the flip
-
+    string current_; // letters typed so far
+    vector<string> submitted_; // accepted guesses
+    vector<vector<string>> scores_; // "green"/"red"/"gray" per tile
+    vector<string> keyStatus_; // 26 entries shown on the keyboard
+    vector<string> pendingKeyStatus_; // applied after the flip
 
     double revealStart_;
     double shakeStart_;
-    double inputUnlockTime_;    // ignores the click that opened this screen
+    double inputUnlockTime_; // ignores the click that opened this screen, very important
     string message_;
     double messageUntil_;
 };
